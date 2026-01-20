@@ -1,0 +1,329 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Zubair Khan – Prediction System</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Segoe UI',Arial;
+  height:100vh;
+  background:radial-gradient(circle at top,#1e3a8a,#020617);
+  color:#fff;
+  overflow:hidden;
+}
+.page{
+  position:absolute;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  transition:.6s ease;
+}
+.hidden{opacity:0;pointer-events:none;transform:scale(.9)}
+.card{
+  width:92%;
+  max-width:420px;
+  background:rgba(0,0,0,.45);
+  border-radius:24px;
+  padding:28px;
+  box-shadow:0 0 40px rgba(0,0,0,.8);
+  animation:float 4s ease-in-out infinite;
+}
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+.big-title{
+  font-size:44px;
+  font-weight:900;
+  letter-spacing:2px;
+  margin:0;
+  background:linear-gradient(90deg,#22d3ee,#a78bfa);
+  -webkit-background-clip:text;
+  color:transparent;
+  text-align:center;
+}
+.center-text{
+  font-size:28px;
+  margin:25px 0 15px;
+  font-weight:700;
+  text-align:center;
+}
+.run-btn{
+  width:100%;
+  padding:16px;
+  margin-top:15px;
+  font-size:20px;
+  font-weight:800;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#22c55e,#4ade80);
+  color:#000;
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}
+  70%{box-shadow:0 0 0 20px rgba(34,197,94,0)}
+  100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}
+}
+.info{
+  margin-top:20px;
+  font-size:14px;
+  line-height:1.6;
+  color:#e5e7eb;
+  text-align:center;
+}
+.info a{
+  text-decoration:none;
+  color:#38bdf8;
+  font-weight:700;
+}
+.disclaimer{
+  margin-top:18px;
+  font-size:12px;
+  color:#facc15;
+  border-top:1px solid rgba(255,255,255,.15);
+  padding-top:10px;
+  text-align:center;
+}
+.buttons{
+  display:flex;
+  gap:12px;
+  margin-top:20px;
+}
+.big-btn{
+  flex:1;
+  padding:20px;
+  font-size:28px;
+  font-weight:900;
+  border:none;
+  border-radius:14px;
+  background:#22c55e;
+  cursor:pointer;
+}
+.small-btn{
+  flex:1;
+  padding:20px;
+  font-size:28px;
+  font-weight:900;
+  border:none;
+  border-radius:14px;
+  background:#f97316;
+  cursor:pointer;
+}
+.history{
+  margin-top:15px;
+  font-size:14px;
+  color:#c7d2fe;
+  text-align:center;
+}
+.result{
+  margin-top:25px;
+  font-size:60px;
+  font-weight:900;
+  text-align:center;
+  background:linear-gradient(90deg,#facc15,#f97316);
+  -webkit-background-clip:text;
+  color:transparent;
+  text-shadow:0 0 30px rgba(250,204,21,.8);
+  min-height:60px;
+}
+.footer{
+  margin-top:20px;
+  font-size:13px;
+  color:#e5e7eb;
+  text-align:center;
+}
+.telegram-btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:12px 18px;
+  font-weight:800;
+  color:#fff;
+  background:#22c55e;
+  border-radius:12px;
+  text-decoration:none;
+}
+#timer{
+  font-size:24px;
+  font-weight:700;
+  text-align:center;
+  margin:10px 0;
+  color:#facc15;
+  text-shadow:0 0 5px #facc15;
+}
+.sync-section{
+  margin:10px 0;
+  text-align:center;
+}
+.sync-input{
+  width:100%;
+  padding:10px;
+  font-size:16px;
+  text-align:center;
+  border-radius:10px;
+  border:2px solid #facc15;
+  background:rgba(0,0,0,0.5);
+  color:white;
+  margin-bottom:10px;
+}
+.sync-btn{
+  width:100%;
+  padding:12px;
+  font-size:18px;
+  font-weight:bold;
+  background:#facc15;
+  color:black;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page" id="page1">
+  <div class="card">
+    <h1 class="big-title">ZUBAIR KHAN</h1>
+    <div class="center-text">RUN A HACK</div>
+    <button class="run-btn" onclick="openSystem()">START SYSTEM</button>
+
+    <div class="info">
+      📢 <b>Official Telegram Channel</b><br>
+      <a href="https://t.me/wingoseason" target="_blank" class="telegram-btn">JOIN NOW</a><br><br>
+
+      💰 <b>Jis ko free 5000 rupees deposit chahiye wo click kare</b><br>
+      <a href="https://www.92star44.com/#/register?invitationCode=28688782379" target="_blank" style="color:#4ade80;font-weight:800">Yaha click karo aur register karo</a><br><br>
+
+      📞 Telegram Contact: <b>@ZKHEADAGENT</b><br><br>
+      📞 WhatsApp Support: <b>03405813190</b> | <b>033389788854</b>
+    </div>
+
+    <div class="disclaimer">
+      ⚠️ Disclaimer: Yeh system sirf educational / pattern study ke liye hai. Koi guaranteed result ya financial promise nahi.
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page hidden" id="page2">
+  <div class="card">
+    <h2 class="big-title" style="font-size:34px">Prediction Panel</h2>
+    
+    <div class="sync-section">
+      <input type="number" id="remainSec" class="sync-input" placeholder="92 Star mein remaining seconds daalo">
+      <button class="sync-btn" onclick="manualSync()">SYNC TIMER</button>
+    </div>
+
+    <div id="timer">30</div>
+
+    <div class="buttons">
+      <button class="big-btn" onclick="addResult('Big')">BIG</button>
+      <button class="small-btn" onclick="addResult('Small')">SMALL</button>
+    </div>
+
+    <div class="history">
+      Last Results: <span id="history">---</span>
+    </div>
+
+    <div class="result" id="output">WAIT</div>
+
+    <div class="footer">
+      📢 Telegram Channel: <a href="https://t.me/wingoseason" target="_blank">@wingoseason</a><br>
+      💰 Game Referral: <a href="https://www.92star44.com/#/register?invitationCode=28688782379" target="_blank">Register Here</a><br>
+      📞 WhatsApp: 03405813190 | 033389788854<br><br>
+      ⚠️ Disclaimer: Pattern based signals • No guarantee • Risk apna
+    </div>
+  </div>
+</div>
+
+<script>
+let results = [];
+let timerInterval;
+let timeLeft = 30;
+
+function updateTimerDisplay() {
+  document.getElementById("timer").innerText = timeLeft < 10 ? "0" + timeLeft : timeLeft;
+}
+
+function startAutoTimer() {
+  clearInterval(timerInterval);
+  timeLeft = 30;
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    timeLeft--;
+    updateTimerDisplay();
+    if (timeLeft <= 0) {
+      clearInterval(timerInterval);
+      document.getElementById("timer").innerText = "TIME UP";
+      document.getElementById("output").innerText = "WAIT";
+      setTimeout(startAutoTimer, 3000);
+    }
+  }, 1000);
+}
+
+function manualSync() {
+  let sec = parseInt(document.getElementById("remainSec").value);
+  if (isNaN(sec) || sec < 1 || sec > 60) {
+    alert("1 se 60 seconds daalo!");
+    return;
+  }
+  clearInterval(timerInterval);
+  timeLeft = sec;
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    timeLeft--;
+    updateTimerDisplay();
+    if (timeLeft <= 0) {
+      clearInterval(timerInterval);
+      document.getElementById("timer").innerText = "TIME UP";
+      document.getElementById("output").innerText = "WAIT";
+      setTimeout(startAutoTimer, 3000);
+    }
+  }, 1000);
+}
+
+function openSystem(){
+  document.getElementById("page1").classList.add("hidden");
+  document.getElementById("page2").classList.remove("hidden");
+  startAutoTimer();
+}
+
+function addResult(val){
+  if (timeLeft <= 0) return;
+
+  results.push(val);
+  if(results.length > 6) results.shift();
+  document.getElementById("history").innerText = results.join(" , ");
+
+  // Delay prediction by 1.5 seconds
+  document.getElementById("output").innerText = "Calculating...";
+  setTimeout(() => {
+    if(results.length < 2){
+      document.getElementById("output").innerText = "WAIT";
+    } else {
+      let last = results[results.length-1];
+      let prev = results[results.length-2];
+      let last4 = results.slice(-4);
+      let big = last4.filter(x=>x==="Big").length;
+      let small = last4.filter(x=>x==="Small").length;
+      let res="";
+
+      if(last===prev) res = last;
+      else if(big>=3) res = "Small";
+      else if(small>=3) res = "Big";
+      else res = last==="Big" ? "Small" : "Big";
+
+      document.getElementById("output").innerText = res;
+    }
+  }, 1500);
+}
+</script>
+
+</body>
+</html>
